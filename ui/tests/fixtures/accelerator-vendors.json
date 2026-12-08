@@ -148,7 +148,16 @@
         "data_parallelism",
         "external_kv_cache"
       ]
+    },
+    {
+      "id": "iluvatar",
+      "brand": "Iluvatar",
+      "frameworks": [
+        "corex"
+      ],
+      "runtimes": [],
+      "features": []
     }
   ],
-  "total": 7
+  "total": 8
 }
